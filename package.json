@@ -21,7 +21,7 @@
     "react-chartkick": "0.5.4"
   },
   "devDependencies": {
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "typescript": "7.0.2"
   }
 }
