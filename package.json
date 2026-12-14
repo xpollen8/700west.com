@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "baseline-browser-mapping": "2.11.42",
-    "chart.js": "4.6.2",
+    "chart.js": "4.6.3",
     "date-fns": "4.4.0",
     "mywrap": "github:xpollen8/mywrap",
     "next": "16.5.0",
